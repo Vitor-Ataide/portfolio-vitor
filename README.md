@@ -1,0 +1,2 @@
+# Portfólio Vitor Miguel
+Site estático em HTML, CSS e JavaScript, sem dependências. Abra index.html no navegador ou use Live Server no VS Code. Para publicar no GitHub Pages, envie os três arquivos para a raiz de um repositório e selecione Settings > Pages > Deploy from a branch > main / root. Edite os projetos no index.html. O efeito Liquid Reveal utiliza Canvas 2D e máscara suave, não WebGL. O projeto CRM é acadêmico e não tem link de código confirmado. O e-mail é público no código. Não há currículo anexado, pois não foi fornecido.
